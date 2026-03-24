@@ -4,7 +4,7 @@ In this assignment, you will start working with **Objects**. You will define **C
 
 First, please read about working with multiple classes: [[MultFiles]]. (You can ignore the mentioned `biuoop-1.4.jar` for now, we will explain about it in [Part 2](#part-2-gui-and-abstract-art).).
 
-We supply this [build.xml](https://github.com/koganam1/BIU_OOP_2026A/blob/main/ass1/build.xml) for the assignment.
+We supply this [build.xml](https://github.com/koganam1/BIU-OOP-B-2026/blob/main/ass1/build.xml) for the assignment.
 Recommendation: Read the entire assignment before you start writing it.
 
 ## Important Note
@@ -95,7 +95,7 @@ The `intersectionWith(Line other)` method is a bit complicated.
 You can find some hints about how to calculate the intersection between two line segments [here](http://www.mathopenref.com/coordintersection.html).
 
 ### Testing your code
-You can perform some sanity-checks for your code using our provided [GeometryTester](https://github.com/koganam1/BIU_OOP_2026A/blob/main/ass1/GeometryTester.java) class.
+You can perform some sanity-checks for your code using our provided [GeometryTester](https://github.com/koganam1/BIU-OOP-B-2026/blob/main/ass1/GeometryTester.java) class.
 
 ### Notes & Edge cases
 
@@ -108,7 +108,7 @@ More formally, lines l1 and l2 are equal if and only if
 or
 (l1.start = l2.end and l1.end = l2.start)
 
-* As you learned in Introduction To Computer Science, computers' representation of numbers are finite and thus not completely accurate. Therefore, it is common to compare doubles using a threshold. You can read more about it in google, and see the usage of it in the [GeometryTester](https://github.com/koganam1/BIU_OOP_2026A/blob/main/ass1/GeometryTester.java) class. 
+* As you learned in Introduction To Computer Science, computers' representation of numbers are finite and thus not completely accurate. Therefore, it is common to compare doubles using a threshold. You can read more about it in google, and see the usage of it in the [GeometryTester](https://github.com/koganam1/BIU-OOP-B-2026/blob/main/ass1/GeometryTester.java) class. 
 
 ## Part 2: GUI and Abstract Art
 
@@ -154,7 +154,7 @@ as well as classes from the `java.util` and `java.awt` packages
 which are part of the java runtime environment (and are always available).
 
 The `GUI`, `DrawSurface` and `Sleeper` classes belong to the `biuoop` package, 
-which are defined in the [biuoop-1.4.jar](https://github.com/koganam1/BIU_OOP_2026A/blob/main/biuoop-1.4.jar) file. In order to use this code, 
+which are defined in the [biuoop-1.4.jar](https://github.com/koganam1/BIU-OOP-B-2026/blob/main/biuoop-1.4.jar) file. In order to use this code, 
 Java needs to know where to look for it. 
 After you download the `biuoop-1.4.jar` file and put it in the directory of the assignment (**not** in the `src`),
 Compile and run the code using:
@@ -197,7 +197,9 @@ For further details, see [the documentation for the biuoop package](https://u.cs
 
 Your goal is to use the GUI class to generate random pictures like the following:
 
-![lines intersection](https://github.com/koganam1/BIU_OOP_2026A/blob/main/ass1/lines_intersections.png)
+![lines intersection](
+![](https://github.com/koganam1/BIU-OOP-B-2026/blob/main/ass1/lines_intersections.png)
+
 
 In this image, we have 10 lines, drawn in black. The middle point in each line is indicated in blue,
 while the intersection points between the lines are indicated in red (the points are filled circles
