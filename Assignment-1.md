@@ -197,8 +197,7 @@ For further details, see [the documentation for the biuoop package](https://u.cs
 
 Your goal is to use the GUI class to generate random pictures like the following:
 
-![lines intersection](
-![](https://github.com/koganam1/BIU-OOP-B-2026/blob/main/ass1/lines_intersections.png)
+![lines intersection](https://github.com/koganam1/BIU-OOP-B-2026/blob/main/ass1/lines_intersections.png)
 
 
 In this image, we have 10 lines, drawn in black. The middle point in each line is indicated in blue,
