@@ -82,7 +82,7 @@ public class Line {
    // Returns true if the lines intersect, false otherwise
    public boolean isIntersecting(Line other) { }
 
-   // Returns true if this 2 lines intersect with this line, false otherwise
+   // Returns true if these 2 lines intersect with this line, false otherwise
    public boolean isIntersecting(Line other1, Line other2) { }
   
    // Returns the intersection point if the lines intersect,
