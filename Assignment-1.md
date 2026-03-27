@@ -31,8 +31,8 @@ A point has an `x` and a `y` value, and can measure the distance to other points
 ```java
 public class Point {
 
-   private Point start;
-   private Point end;
+   private double x;
+   private double y;
 
    // constructor
    public Point(double x, double y) { }
@@ -63,6 +63,10 @@ segment.
 
 ```java
 public class Line {
+
+   private Point start;
+   private Point end;
+
    // constructors
    public Line(Point start, Point end) { }
    public Line(double x1, double y1, double x2, double y2) { }
