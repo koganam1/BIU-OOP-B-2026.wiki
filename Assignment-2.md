@@ -207,7 +207,7 @@ As before, this program is invoked from the commandline, and each argument is a 
 
   
   Your window should look something like this:
-  ![multipleFrame](https://github.com/koganam1/BIU_OOP_2025B/blob/main/ass2/MultipleFramesBouncingBalln.png)
+  ![multipleFrame](https://github.com/koganam1/BIU-OOP-B-2026/blob/main/ass2/MultipleFramesBouncingBalln.png)
 
 
 (As before, the number of balls is not fixed, but you can assume an even number of balls. We note that it is a much better practice to somehow handle also the case of a non-even number of balls.)
