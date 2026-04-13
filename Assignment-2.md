@@ -4,7 +4,7 @@ In this assignment you will continue working with **Objects**. You will define *
 
 First, please read about working with multiple classes: [[MultFiles]].
 
-We supply this [build.xml](https://github.com/koganam1/BIU_OOP_2026B/blob/main/ass2/build.xml) for the assignment.
+We supply this [build.xml](https://github.com/koganam1/BIU-OOP-B-2026/blob/main/ass2/build.xml) for the assignment.
 Recommendation: read the entire assignment before you start writing it.
 
 ## Important Note
