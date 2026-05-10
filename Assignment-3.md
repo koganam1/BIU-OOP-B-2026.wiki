@@ -215,7 +215,7 @@ the obstacles in the game environment:
 1. Change the Ball object to hold a reference to a GameEnvironment.
 2. The `moveOneStep()` method should change to support arbitrary collisions.
 
-Here is the movement algorithm the ball should follow (we assume that a ball hits a surface if its center hits a surface, and we assume the ball will be small enough for this to look good):
+Here is the movement algorithm the ball should follow:
 
 ```
 1) Compute the ball trajectory (the trajectory is "how the ball will move
