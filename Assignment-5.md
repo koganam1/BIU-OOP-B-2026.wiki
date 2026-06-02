@@ -38,6 +38,7 @@ You may use **draw.io** to create the diagram, or any other diagramming tool, an
 Most (or all) of the diagram should be prepared **before you start coding**, and should guide your design decisions throughout the implementation.
 
 The diagram should include the names of fields and methods that are important for each class, and use the arrow types you learned to distinguish, for example, between inheritance, composition, and aggregation.
+
 ---
 
 ## Part 0: Code Organization Into Packages
