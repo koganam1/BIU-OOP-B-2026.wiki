@@ -46,7 +46,7 @@ By this point, your project probably has a non-trivial number of classes. We wan
 For example, in your project you could have separate packages for classes that are related to the geometry primitives (Point, Circle, Rectangle), the collision detection part, the different sprites, and so on.
 
 You can learn more about the Java packaging mechanism [here](http://docs.oracle.com/javase/tutorial/java/package/index.html).
-You should also take a look at [our guide for organizing your code with packages](https://github.com/koganam1/BIU-OOP-B-2026/blob/main/ass5/Organizing-your-code-with-packages.md.txt) for understanding what should be the full structure of your project.
+You should also take a look at [our guide for organizing your code with packages](https://github.com/koganam1/BIU-OOP-B-2026/blob/main/ass5/Organizing-your-code-with-packages.md) for understanding what should be the full structure of your project.
 
 
 When using packages the use of `*.java` in the compilation command is no longer enough. To avoid listing all the java files manually, the compiler provides a way to get the list of files it needs to compile from a file.
