@@ -164,7 +164,7 @@ public class Block implements Collidable, Sprite, HitNotifier {
 
 ```
 
-
+```
 NOTE: why did we copy all the elements before iterating in the notifyAll method?
 ---------------------------------------------------------------------------------
 This is needed because we may be calling the removeHitListener or the addHitListener
@@ -174,7 +174,7 @@ we chose to perform the iteration on a copy of the list instead.
 
 (You probably want to do the same when iterating over the elements of the
 SpriteCollection and GameEnvironment classes)
-
+```
 
 Additionally, we need to change the ball color after every contact.
 
