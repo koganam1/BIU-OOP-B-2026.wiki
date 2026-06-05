@@ -363,7 +363,7 @@ To remind you, the structure of the zip file should be:
 Once you are in the ass5 folder, the compilation command is
 
 ```
-ant complie
+ant compile
 ```
 
 and to run:
